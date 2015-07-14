@@ -17,6 +17,7 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 |  | Exon count internal to CNV |  |
 |  | UTR internal to CNV | [http://www.gencodegenes.org/](http://www.gencodegenes.org/)    |
 |  |  |  |
-|  |  |  |
+| PhastCon | PhastCon element count |  |
+|  | PhastCon element Scores (Minimum and Maxmum) |  |
   
 
