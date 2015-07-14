@@ -8,8 +8,13 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 
 ### Functionally significant information
 
-| Source   |      Information      |  Link |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Source   | Information   |  Link |
+|----------|---------------|------:|
+| Gencode  |  HGNC Gene name |  |
+|  |    Gene type   |    |
+|  | GeneID (Ensemble) |   |
+|  | TranscriptID (Ensemble) |   |
+|  | Exon count internal to CNV |  |
+|  | UTR internal to CNV |   |
+
+
