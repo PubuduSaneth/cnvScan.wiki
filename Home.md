@@ -1,4 +1,5 @@
-# cnvScan: CNV screening and annotating tool
+# cnvScan
+### CNV screening and annotating tool
 
 ***
 
