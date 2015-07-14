@@ -10,7 +10,7 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 
 | Source   | Information   |  Link |
 |----------|---------------|------:|
-| Gencode  |  HGNC Gene name |  |
+| [GENCODE](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to)  |  HGNC Gene name |  |
 |  |    Gene type   |    |
 |  | GeneID (Ensemble) |   |
 |  | TranscriptID (Ensemble) |   |
