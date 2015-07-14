@@ -17,4 +17,4 @@ This page describes how to generate source datasets used in cnvScan
 1. Sort and combine to generate HAVANA or ENSEMBL Gencode dataset
  11. `cat  havana_gencode.v19.annotation.gtf notInHanana_gencode.v19.annotation.gtf | awk 'BEGIN{OFS="\t"}{if($1 !~ /X|Y|M/) {print substr($1,4), $0}}' | sort -k1,1n -k4,4n -k5,5n | cut -d $'\t' -f2- > auto_h_or_e_gencode.v19.annotation.gtf`
  11. `cat  havana_gencode.v19.annotation.gtf notInHanana_gencode.v19.annotation.gtf | awk 'BEGIN{OFS="\t"}{if($1 ~ /X|Y|M/) {print substr($1,4), $0}}' | sort -k1,1 -k4,4n -k5,5n | cut -d $'\t' -f2- > sex_h_or_e_gencode.v19.annotation.gtf`
- 11. `cat head_gencode21 auto_h_or_e_gencode.v19.annotation.gtf sex_h_or_e_gencode.v19.annotation.gtf > havana_or_ensembl_gencode.v19.annotation.gtf`
+ 11. `cat header auto_h_or_e_gencode.v19.annotation.gtf sex_h_or_e_gencode.v19.annotation.gtf > havana_or_ensembl_gencode.v19.annotation.gtf`
