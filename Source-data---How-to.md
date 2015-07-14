@@ -3,9 +3,9 @@ This page describes how to generate source datasets used in cnvScan
 
 ***
 
-### 1. Gencode data
+### 1. GENCODE data
 
-1. Download the Gencode version you will you in your annotation process from ....
+1. Download the GENCODE version you will you in your annotation process from [http://www.gencodegenes.org/releases/current.html](GENCODE current release)
 1. Extract HAVANA annotations
  11. `gunzip -c gencode.v19.annotation.gtf.gz | awk '{if($2 == "HAVANA") print $0}' >  havana_gencode.v19.annotation.gtf`
 1. Extract ENSEMBL annotations
@@ -14,7 +14,7 @@ This page describes how to generate source datasets used in cnvScan
  11. `gunzip -c gencode.v19.annotation.gtf.gz | grep -P "^##" > header`
 1. Identify Ensemble records which are not annotated in HAVANA project
  11. `intersectBed -a ensembl_gencode.v19.annotation.gtf -b havana_gencode.v19.annotation.gtf -v > notInHanana_gencode.v19.annotation.gtf`
-1. Sort and combine to generate HAVANA or ENSEMBL Gencode dataset
+1. Sort and combine to generate HAVANA or ENSEMBL GENCODE dataset
  11. `cat  havana_gencode.v19.annotation.gtf notInHanana_gencode.v19.annotation.gtf | awk 'BEGIN{OFS="\t"}{if($1 !~ /X|Y|M/) {print substr($1,4), $0}}' | sort -k1,1n -k4,4n -k5,5n | cut -d $'\t' -f2- > auto_h_or_e_gencode.v19.annotation.gtf`
  11. `cat  havana_gencode.v19.annotation.gtf notInHanana_gencode.v19.annotation.gtf | awk 'BEGIN{OFS="\t"}{if($1 ~ /X|Y|M/) {print substr($1,4), $0}}' | sort -k1,1 -k4,4n -k5,5n | cut -d $'\t' -f2- > sex_h_or_e_gencode.v19.annotation.gtf`
  11. `cat header auto_h_or_e_gencode.v19.annotation.gtf sex_h_or_e_gencode.v19.annotation.gtf > havana_or_ensembl_gencode.v19.annotation.gtf`
