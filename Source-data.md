@@ -8,7 +8,7 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 
 ### Functionally significant information
 
-| Tables   |      Are      |  Cool |
+| Source   |      Information      |  Link |
 |----------|:-------------:|------:|
 | col 1 is |  left-aligned | $1600 |
 | col 2 is |    centered   |   $12 |
