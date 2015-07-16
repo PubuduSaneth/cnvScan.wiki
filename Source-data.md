@@ -21,4 +21,8 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 |  | PhastCon element Scores (Minimum and Maximum) | [Link](http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/)  |
 |  |  |  |
 | Haploinsufficiency index | Haploinsufficiency score | [Link] (http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
-  
+|  |  |  |
+| Gene intolerance | Gene intolerance score | [Link] (http://chgv.org/GenicIntolerance/) |
+
+### Known CNVs
+
