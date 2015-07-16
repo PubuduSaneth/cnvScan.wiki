@@ -19,15 +19,15 @@ This page describes how to generate source datasets used in cnvScan
  11. `cat  havana_gencode.v19.annotation.gtf notInHanana_gencode.v19.annotation.gtf | awk 'BEGIN{OFS="\t"}{if($1 ~ /X|Y|M/) {print substr($1,4), $0}}' | sort -k1,1 -k4,4n -k5,5n | cut -d $'\t' -f2- > sex_h_or_e_gencode.v19.annotation.gtf`
  11. `cat header auto_h_or_e_gencode.v19.annotation.gtf sex_h_or_e_gencode.v19.annotation.gtf > havana_or_ensembl_gencode.v19.annotation.gtf`
 
-## 2. PhastCon
+### 2. PhastCon
 
-## 3. Haploinsufficiency index
+### 3. Haploinsufficiency index
 
-## 4. Gene intolerance
+### 4. Gene intolerance
 
-## 5. Sanger high resolution CNVs
+### 5. Sanger high resolution CNVs
 
-## 6. DGV
+### 6. DGV
 
 ## 7. Curated high quality DGV
 
