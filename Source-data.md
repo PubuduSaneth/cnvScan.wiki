@@ -44,6 +44,11 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 
 | Source   | Information   | |
 |:----------|:---------------|:------|
+| OMIM morbid map | OMIM disease |  |
 |  |  |  |
+|  | Pubmed ID | [Link](http://www.omim.org) |
 |  |  |  |
+| DECIPHER | DECIPHER development disorder genes | [Link](https://decipher.sanger.ac.uk/ddd#ddgenes) |
 |  |  |  |
+| ClinVar | ClinVar disease |  |
+|  | HGVS name of the variant | [Link](http://www.ncbi.nlm.nih.gov/clinvar/) |
