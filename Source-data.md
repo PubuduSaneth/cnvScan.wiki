@@ -23,6 +23,18 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 | Haploinsufficiency index | Haploinsufficiency score | [Link] (http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
 |  |  |  |
 | Gene intolerance | Gene intolerance score | [Link] (http://chgv.org/GenicIntolerance/) |
+|  |  |  |
 
 ### Known CNVs
 
+| Source   | Information   | |
+|:----------|:---------------|:------|
+| Sanger high resolution CNVs | Sanger CNV count | [Link] (https://www.sanger.ac.uk/research/areas/humangenetics/cnv/highres_discovery.html) |
+|  |  |  |
+| DGV | DGV CNV count |  |
+|  | Variant type |  |
+|  | Variant subtype |  |
+|  | Pubmed ID | [Link] (http://dgv.tcag.ca/dgv/app/home) |
+|  |  |  |
+| Curated high quality DGV | CNVs from 2 stringency levels |  |
+|  | CNV population frequencies | [Link](http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
