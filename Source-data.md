@@ -15,8 +15,8 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 |  | GeneID (Ensemble) |  |
 |  | TranscriptID (Ensemble) |   |
 |  | Exon count internal to CNV |  |
-|  | UTR internal to CNV | [http://www.gencodegenes.org/](http://www.gencodegenes.org/)    |
+|  | UTR internal to CNV | [Link](http://www.gencodegenes.org/)    |
 |  |  |  |
 | PhastCon | PhastCon element count | |
-|  | PhastCon element Scores (Minimum and Maximum) | [http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/](http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/)  |
+|  | PhastCon element Scores (Minimum and Maximum) | [Link](http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/)  |
   
