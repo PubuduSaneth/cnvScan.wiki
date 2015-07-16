@@ -23,7 +23,6 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 | Haploinsufficiency index | Haploinsufficiency score | [Link] (http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
 |  |  |  |
 | Gene intolerance | Gene intolerance score | [Link] (http://chgv.org/GenicIntolerance/) |
-|  |  |  |
 
 ### Known CNVs
 
@@ -42,3 +41,9 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 | 1000 Genomes CNVs | Deletions & Insertions | [Link] (http://www.1000genomes.org/announcements/mapping-copy-number-variation-population-scale-genome-sequencing-2011-02-03) |
 
 ## Clinically relevant information
+
+| Source   | Information   | |
+|:----------|:---------------|:------|
+|  |  |  |
+|  |  |  |
+|  |  |  |
