@@ -29,12 +29,12 @@ This page describes how to generate source datasets used in cnvScan
 
 ### 6. DGV
 
-## 7. Curated high quality DGV
+### 7. Curated high quality DGV
 
-## 8. 1000 Genomes CNVs
+### 8. 1000 Genomes CNVs
 
-## 9. OMIM morbid map
+### 9. OMIM morbid map
 
-## 10. DECIPHER
+### 10. DECIPHER
 
-## 11. ClinVar
+### 11. ClinVar
