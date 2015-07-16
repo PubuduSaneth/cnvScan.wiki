@@ -40,3 +40,5 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 |  | CNV population frequencies | [Link](http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
 |  |  |  |
 | 1000 Genomes CNVs | Deletions & Insertions | [Link] (http://www.1000genomes.org/announcements/mapping-copy-number-variation-population-scale-genome-sequencing-2011-02-03) |
+
+## Clinically relevant information
