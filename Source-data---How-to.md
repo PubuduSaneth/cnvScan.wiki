@@ -27,6 +27,11 @@ This page describes how to generate source datasets used in cnvScan
 
 ### 3. Haploinsufficiency index
 
+1. Download Dataset_S2.txt (Supplementary Information ) from [http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154)
+2. Extract necessary information and generate the bed file 
+ 11. `awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[2] } }' Dataset_S2.txt > haploinsufficiencyindex_withimputation.bed`
+awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[2] } }' Dataset_S2.txt > haploinsufficiencyindex_withimputation.bed
+
 ### 4. Gene intolerance
 
 ### 5. Sanger high resolution CNVs
