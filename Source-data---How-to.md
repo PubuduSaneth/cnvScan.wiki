@@ -51,7 +51,16 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
 
 ### 7. Curated high quality DGV
 
+1. Download Supplementary information Table S9 (7.2 MB) and Supplementary information Table S10 (3.5 MB) and convert to tab delimited text files (s9.txt and s10.txt).
+2. Extract necessary information and generate bed file.
+ 11. `awk 'BEGIN{OFS="\t"}{print substr($1,4),$2,$3,$4,$8":"$9":"$10":"$11":"$12":"$15}' s9.tab > cnvMap_stringencyLevel2.bed`
+ 11. `awk 'BEGIN{OFS="\t"}{print substr($1,4),$2,$3,$4,$8":"$9":"$10":"$11":"$12":"$15}' s10.tab > cnvMap_stringencyLevel12.bed` 
+
 ### 8. 1000 Genomes CNVs
+
+1. Download deletions and insertions reported in [1000 genomes project] (ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/pilot_data/paper_data_sets/companion_papers/mapping_structural_variation/)
+ 11. union.2010_06.deletions.sites.vcf.gz and union.2010_06.deletions.sites.vcf.gz.tbi
+ 11. union.2010_09.TandemDuplications.genotypes.vcf.gz and union.2010_09.TandemDuplications.genotypes.vcf.gz.tbi
 
 ### 9. OMIM morbid map
 
