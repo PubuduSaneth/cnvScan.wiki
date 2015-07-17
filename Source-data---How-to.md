@@ -34,6 +34,10 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
 
 ### 4. Gene intolerance
 
+1. Download the dataset from [GenicIntolerance](http://chgv.org/GenicIntolerance/data/SCORES_n12_4NR_v16May15.txt)
+1. Extract gene name and the observed and expected functional variants ratio (%OEratio)
+ 11. `awk -F "\t" 'BEGIN{OFS="\t"}{if($19 !~ "NA") print $1,$19}' SCORES_n12_4NR_v16May15.txt > SCORES_n12_4NR_v16May15.txt-OEratioPtile.txt`
+
 ### 5. Sanger high resolution CNVs
 
 ### 6. DGV
