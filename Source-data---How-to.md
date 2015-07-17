@@ -20,6 +20,10 @@ This page describes how to generate source datasets used in cnvScan
  11. `cat header auto_h_or_e_gencode.v19.annotation.gtf sex_h_or_e_gencode.v19.annotation.gtf > havana_or_ensembl_gencode.v19.annotation.gtf`
 
 ### 2. PhastCon
+1. Download PhastConsElements (Eg. phastConsElements100way.txt.gz) file from [UCSC download](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/database/) 
+1. Extract necessary information and generate bed file (Chrom, ChromStart, ChromEnd, name, score)
+ 11`gunzip -c phastConsElements100way.txt.gz  | cut -f2,3,4,5,6 > phastConsElements100wayFormatted.bed.gz`
+ 11. Index the bed file using tabix (http://www.htslib.org/doc/tabix.html) (http://bioinformatics.oxfordjournals.org/content/27/5/718.full)
 
 ### 3. Haploinsufficiency index
 
