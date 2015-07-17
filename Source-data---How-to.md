@@ -51,7 +51,7 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
 
 ### 7. Curated high quality DGV
 
-1. Download Supplementary information Table S9 (7.2 MB) and Supplementary information Table S10 (3.5 MB) and convert to tab delimited text files (s9.txt and s10.txt).
+1. Download [Supplementary information Table S9 (7.2 MB)] (www.nature.com/nrg/journal/v16/n3/extref/nrg3871-s9.xls) and [Supplementary information Table S10 (3.5 MB)] (www.nature.com/nrg/journal/v16/n3/extref/nrg3871-s10.xls) and convert to tab delimited text files (s9.txt and s10.txt).
 2. Extract necessary information and generate bed file.
  11. `awk 'BEGIN{OFS="\t"}{print substr($1,4),$2,$3,$4,$8":"$9":"$10":"$11":"$12":"$15}' s9.tab > cnvMap_stringencyLevel2.bed`
  11. `awk 'BEGIN{OFS="\t"}{print substr($1,4),$2,$3,$4,$8":"$9":"$10":"$11":"$12":"$15}' s10.tab > cnvMap_stringencyLevel12.bed` 
