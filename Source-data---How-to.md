@@ -66,4 +66,12 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
 
 ### 10. DECIPHER
 
+1. Download information from [Developmental Disorder Genes](https://decipher.sanger.ac.uk/assets/ddd/ddg2p_20141118.zip)
+1. Extract necessary information and create the bed file. 
+ 11. `awk -F '\t' 'BEGIN{OFS="\t"}{a=$13;b=$14;c=$17; if($13==""){a="NA"} if($14 == ""){b="NA"} if($17 == ""){c="NA"} print $6,a"|"b"|"c }' DDG2P_freeze_with_gencode19_genomic_coordinates_20141118.txt > cnvScan_DDG2P_freeze_with_gencode19_genomic_coordinates_20141118.txt`
+
 ### 11. ClinVar
+
+1. Download ClinVar variant file from [ClinVar database] (ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh37/archive/2015/clinvar_20150106.vcf.gz)
+ 11. clinvar_20150106.vcf.gz
+ 11. clinvar_20150106.vcf.gz.tbi
