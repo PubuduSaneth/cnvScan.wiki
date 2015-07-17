@@ -39,6 +39,9 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
  11. `awk -F "\t" 'BEGIN{OFS="\t"}{if($19 !~ "NA") print $1,$19}' SCORES_n12_4NR_v16May15.txt > SCORES_n12_4NR_v16May15.txt-OEratioPtile.txt`
 
 ### 5. Sanger high resolution CNVs
+1. Download the CNV file from [High resolution CNV discovery (Conrad et al, 2010)](ftp://ftp.sanger.ac.uk/pub/project/humgen/cnv/Validated_CNVEs_v5_4Release.txt)
+1. Extract CNV info and generate the bed file
+ 11. `awk 'BEGIN{OFS="\t"}{if($1 != "CNVE") print $2,$3,$4,$1}' conrad.et.al.2010_Validated_CNVEs_v5_4Release.txt > conrad.et.al.2010_Validated_CNVEs_v5_4Release.bed`
 
 ### 6. DGV
 
