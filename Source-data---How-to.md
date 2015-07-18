@@ -45,7 +45,7 @@ awk 'BEGIN{OFS="\t"}{if($1 ~ /chr/){split($4,a,"|"); print $1,$2,$3,a[1],a[3],a[
 
 ### 6. DGV
 
-1. Download DGV variants from [DGV] (http://dgv.tcag.ca/dgv/docs/GRCh37_hg19_variants_2014-10-16.txt)
+1. Download DGV variants from [Database of Genomic Variants] (http://dgv.tcag.ca/dgv/docs/GRCh37_hg19_variants_2014-10-16.txt)
 2. Generate the bed file.
  11. `awk 'BEGIN{OFS="\t"}{print "chr"$2,$3,$4,$5,$6,$8}' GRCh37_hg19_variants_2014-10-16.txt > dgv_GRCh37_hg19_variants_2014-10-16.tab`
 
