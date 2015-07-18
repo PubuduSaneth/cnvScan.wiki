@@ -6,6 +6,10 @@ cnvScan use several source datasets to annotate CNVs. The annotation provided by
 1. Known CNVs
 1. Clinically relevant information
 
+All the source datasets used in the annotation process are available via our [google drive folder] (https://drive.google.com/folderview?id=0Bzdq1mHGGBesfi1zcWlrWU1aTHhaNnN2X0ZETEc0WTBSdlRkRTZVQ2l1cExDd1VnUUdSNEE&usp=sharing)
+
+Please follow the rest of the document if you wish to generate datasets for cnvScan from original source files.
+
 ### Functionally significant information
 
 | Source   | Information   | |
