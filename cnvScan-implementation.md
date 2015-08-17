@@ -23,7 +23,7 @@ done`
 ### 3. Run cnvScan
 
 * Run cnvScan with CNV predictions from multiple samples
-* cnvScan_run.py require three parameters: 
+ * cnvScan_run.py require three parameters: 
   * 1. cnvScan input file
   * 2. cnvScan output file
   * 3. in-house database file
