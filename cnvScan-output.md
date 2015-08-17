@@ -10,7 +10,7 @@
 | 6 | len | Length of the CNV (in bp) |  |
 | 7 | inDB_MinMaxMedian | Minimum, Maximum and Median database score (CNVQ) |  |
 | 8 | gene_name | List of genes internal to the CNV. Genes completely internal to CNV are indicated with :F and Genes partially covered are indicated with :P |  |
-| 9 | gene_type |  |  |
+| 9 | gene_type | [Gene type in GENCODE](http://www.gencodegenes.org/gencode_biotypes.html) |  |
 | 10 | gene_id |  |  |
 | 11 | exon_count |  |  |
 | 12 | UTR |  |  |
