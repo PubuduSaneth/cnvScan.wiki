@@ -1,6 +1,6 @@
 # cnvScan implementation
 
-## Formatting CNV results file
+### 1. Formatting CNV results file
 
 * Generate cnvScan input from ExCopyDepth and ExomeDepth
  * `for f in $(find . -name "*_ExCopyDepth.dat")
