@@ -32,3 +32,4 @@ do
 wc -l $f
 python cnvScan_v3.py $f $f'_cnvScan.out.tab' 'DB/DB.txt.sorted.bed.gz'
 done`
+
