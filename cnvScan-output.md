@@ -1,5 +1,7 @@
 # cnvScan output file format
 
+File format of the cnvScan output file
+
 | ColumnID | Column name | Description |
 |:---------|:------------|:------------|
 | 1 | chr | Chromosome |
