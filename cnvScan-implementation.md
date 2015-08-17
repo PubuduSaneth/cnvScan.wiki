@@ -23,8 +23,12 @@ done`
 ### 3. Run cnvScan
 
 * Run cnvScan with CNV predictions from multiple samples
- * `for f in $(find . -name "*ExCopyDepth_cnvScan.ready.bed" -type f)
+* cnvScan parameters: 
+ * 1. cnvScan input file
+ * 2. cnvScan output file
+ * 3. in-house database file
+ * `for f in $(find . -name "*_cnvScan.ready.bed" -type f)
 do
 wc -l $f
-python cnvScan_v3.py $f $f'_cnvScan.tab' '/home/saneth/Documents/CNVScanPaper/PID-total/DB/ExCopyDepth-65DB.txt.sorted.bed.gz'
+python cnvScan_v3.py $f $f'_cnvScan.out.tab' 'DB/DB.txt.sorted.bed.gz'
 done`
