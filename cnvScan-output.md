@@ -2,14 +2,14 @@
 
 | ColumnID | Column name | Description | Eg |
 |:---------|:------------|:------------|:---|
-| 1 | chr |  |  |
-| 2 | start |  |  |
-| 3 | end |  |  |
-| 4 | cnv_state |  |  |
-| 5 | score |  |  |
-| 6 | len |  |  |
-| 7 | inDB_MinMaxMedian |  |  |
-| 8 | gene_name |  |  |
+| 1 | chr | Chromosome |  |
+| 2 | start | Start genomic location  |  |
+| 3 | end | End genomic location |  |
+| 4 | cnv_state | Deletion / Duplication | 1 or 3 |
+| 5 | score | Default CNV prediction score |  |
+| 6 | len | Length of the CNV (in bp) |  |
+| 7 | inDB_MinMaxMedian | Minimum, Maximum and Median database score (CNVQ) |  |
+| 8 | gene_name | List of genes internal to the CNV. Genes completely internal to CNV are indicated with :F and Genes partially covered are indicated with :P |  |
 | 9 | gene_type |  |  |
 | 10 | gene_id |  |  |
 | 11 | exon_count |  |  |
