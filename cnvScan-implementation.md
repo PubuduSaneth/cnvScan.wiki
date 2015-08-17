@@ -1,5 +1,10 @@
 # cnvScan implementation
 
+cnvScan can be implemented in three main steps.
+1. CNV prediction and using resulting CNVs as cnvScan input
+1. CNV prediction quality assessment and annotation
+1. CNV filtration
+
 ### 1. Formatting CNV results file
 
 * Generate cnvScan input from ExCopyDepth and ExomeDepth
