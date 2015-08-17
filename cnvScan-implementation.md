@@ -25,8 +25,8 @@ done`
 * Run cnvScan with CNV predictions from multiple samples
  * cnvScan_run.py require three parameters: 
    * 1. cnvScan input file
-   * 2. cnvScan output file
-   * 3. in-house database file
+    * 2. cnvScan output file
+    * 3. in-house database file
  * `for f in $(find . -name "*_cnvScan.ready.bed" -type f)
 do
 wc -l $f
@@ -37,8 +37,8 @@ done`
 * Filter cnvScan output file
  * cnvScan_run.py can take 3 parameters
    * 1. Quality score
-   * 2. Path to the folder with cnvScan output files
-   * 3. Tabix indexed candidate gene list (Not a mandatory parameter)
+    * 2. Path to the folder with cnvScan output files
+    * 3. Tabix indexed candidate gene list (Not a mandatory parameter)
  * `python cnvScan_VarFilt.py 10 <path to the cnvScan result files> ` 
 
 
