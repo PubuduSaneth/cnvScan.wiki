@@ -3,8 +3,19 @@
 ### 1. Formatting CNV results file
 
 * Generate cnvScan input from ExCopyDepth and ExomeDepth
- * `for f in $(find . -name "*_ExCopyDepth.dat")
+ 1 `for f in $(find . -name "*<CNV results file>")
 do
 echo $f
 awk 'BEGIN{OFS="\t";cnv=""}{if($1 != "start.p") { if($3=="deletion"){cnv=1}else if($3=="duplication"){cnv=3}  split($8,a,":"); split(a[2],b,"-"); print substr(a[1],4),b[1],b[2],cnv,$9}}' $f > ${f:2:7}'_ExCopyDepth_cnvScan.ready.bed'
 done`
+
+### 2. Creating in-house database
+
+* In-house database from cnvScan input
+ 1 `for f in $(find . -name "*ExCopyDepth_cnvScan.ready.bed" -type f)
+do
+awk 'BEGIN{OFS="\t"}{print $0,substr(FILENAME,3,7)}' $f >> DB/ExCopyDepth-65DB.txt
+done`
+ 1 `sort -k1,1 -k2n,2 -k3n,3  DB/ExCopyDepth-65DB.txt >  DB/ExCopyDepth-65DB.txt.sorted.bed`
+ 1 `bgzip  DB/ExCopyDepth-65DB.txt.sorted.bed` 
+ 1 `tabix -p bed  DB/ExCopyDepth-65DB.txt.sorted.bed.gz`
