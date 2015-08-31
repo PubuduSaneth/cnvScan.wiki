@@ -12,7 +12,7 @@ cnvScan can be implemented in three main steps.
  * `for f in $(find . -name "*<CNV results file>");
 do
 echo $f
-awk 'BEGIN{OFS="\t";cnv=""}{if($1 != "start.p") { if($3=="deletion"){cnv=1}else if($3=="duplication"){cnv=3}  split($8,a,":"); split(a[2],b,"-"); print substr(a[1],4),b[1],b[2],cnv,$9}}' $f > ${f:2:7}'_cnvScan.ready.bed'
+awk 'BEGIN{OFS="\t";cnv=""}{if($1 != "start.p") { if($3=="deletion"){cnv=1}else if($3=="duplication"){cnv=3}  split($8,a,":"); split(a[2],b,"-"); print substr(a[1],4),b[1],b[2],cnv,$9}}' $f > ${f:2:7}'_cnvScan.ready.bed';
 done`
 
 ### 2. Creating in-house database
@@ -20,7 +20,7 @@ done`
 * In-house database from cnvScan input
  * `for f in $(find . -name "*_cnvScan.ready.bed" -type f);
 do
-awk 'BEGIN{OFS="\t"}{print $0,substr(FILENAME,3,7)}' $f >> DB/DB.txt
+awk 'BEGIN{OFS="\t"}{print $0,substr(FILENAME,3,7)}' $f >> DB/DB.txt;
 done`
  * `sort -k1,1 -k2n,2 -k3n,3  DB/ExCopyDepth-65DB.txt >  DB/DB.txt.sorted.bed`
  * `bgzip  DB/DB.txt.sorted.bed` 
@@ -36,7 +36,7 @@ done`
  * `for f in $(find . -name "*_cnvScan.ready.bed" -type f);
 do
 wc -l $f
-python cnvScan_run.py $f $f'_cnvScan.out.tab' 'DB/DB.txt.sorted.bed.gz'
+python cnvScan_run.py $f $f'_cnvScan.out.tab' 'DB/DB.txt.sorted.bed.gz';
 done`
 
 ### 4. CNV filtration
