@@ -9,7 +9,7 @@ cnvScan can be implemented in three main steps.
 ### 1. Formatting CNV results file
 
 * Generate cnvScan input from ExCopyDepth and ExomeDepth
- * `for f in $(find . -name "*<CNV results file>")
+ * `for f in $(find . -name "*<CNV results file>");
 do
 echo $f
 awk 'BEGIN{OFS="\t";cnv=""}{if($1 != "start.p") { if($3=="deletion"){cnv=1}else if($3=="duplication"){cnv=3}  split($8,a,":"); split(a[2],b,"-"); print substr(a[1],4),b[1],b[2],cnv,$9}}' $f > ${f:2:7}'_cnvScan.ready.bed'
@@ -18,7 +18,7 @@ done`
 ### 2. Creating in-house database
 
 * In-house database from cnvScan input
- * `for f in $(find . -name "*_cnvScan.ready.bed" -type f)
+ * `for f in $(find . -name "*_cnvScan.ready.bed" -type f);
 do
 awk 'BEGIN{OFS="\t"}{print $0,substr(FILENAME,3,7)}' $f >> DB/DB.txt
 done`
@@ -33,7 +33,7 @@ done`
    * 1. cnvScan input file
     * 2. cnvScan output file
     * 3. in-house database file
- * `for f in $(find . -name "*_cnvScan.ready.bed" -type f)
+ * `for f in $(find . -name "*_cnvScan.ready.bed" -type f);
 do
 wc -l $f
 python cnvScan_run.py $f $f'_cnvScan.out.tab' 'DB/DB.txt.sorted.bed.gz'
