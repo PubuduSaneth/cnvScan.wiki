@@ -48,5 +48,5 @@ done`
  * `python cnvScan_VarFilt.py 10 <path to the cnvScan result files> ` 
 
 ### 5. Test dataset to run cnvScan
-* Download the ExomeCopy CNV results files of 14 1000 genomes exomes and cnvScan inhouse database to test cnvScan
+* Download the ExomeCopy CNV results files of 14, 1000 genomes exomes and cnvScan inhouse database to test cnvScan
  * [cnvScan test dataset](https://drive.google.com/open?id=0Bzdq1mHGGBescFJoYzFacFV4SnM) 
