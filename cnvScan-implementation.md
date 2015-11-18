@@ -50,3 +50,7 @@ done`
 ### 5. Test dataset to run cnvScan
 * Download the ExomeCopy CNV results files of 14, 1000 genomes exomes and cnvScan inhouse database to test cnvScan
  * [cnvScan test dataset](https://drive.google.com/open?id=0Bzdq1mHGGBescFJoYzFacFV4SnM) 
+
+### 6. cnvScan dependencies
+* Following python packages are required for the cnvScan implementation
+ * pybedtools (version: '0.6.7' ** cnvScan Bedtool object creation method is not optimized for pybedtools v.0.7.0), pysam, vcf, numpy, scipy
