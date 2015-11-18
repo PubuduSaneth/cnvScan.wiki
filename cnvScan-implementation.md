@@ -54,7 +54,8 @@ done`
 ### 6. cnvScan dependencies
 * Following python packages are required for the cnvScan implementation
  * pybedtools (version: 0.6.7, ** cnvScan Bedtool object creation method is not optimized for pybedtools v.0.7.0) 
- * pysam
- * vcf 
- * numpy
- * scipy
+ * pysam (version: 0.8.4*)
+ * vcf
+ * numpy (version: 1.9.2*)
+ * scipy (version: 0.13.3*)
+  * *cnvScan is only tested with the specified version.
