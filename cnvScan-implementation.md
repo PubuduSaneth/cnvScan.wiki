@@ -59,4 +59,4 @@ done`
  * numpy (version: 1.9.2*)
  * scipy (version: 0.13.3*)
 
-(*cnvScan is only tested with the specified version.)
+  >*cnvScan is only tested with the specified version.
