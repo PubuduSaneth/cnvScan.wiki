@@ -20,7 +20,7 @@ done`
 * In-house database from cnvScan input
  * `for f in $(find . -name "*_cnvScan.ready.bed" -type f);
 do
-awk 'BEGIN{OFS="\t"}{print $0,substr(FILENAME,3,7)}' $f >> DB/DB.txt;
+awk 'BEGIN{OFS="\t"}{print $0,FILENAME}' $f >> DB/DB.txt;
 done`
  * `sort -k1,1 -k2n,2 -k3n,3  DB/DB.txt >  DB/DB.txt.sorted.bed`
  * `bgzip  DB/DB.txt.sorted.bed` 
