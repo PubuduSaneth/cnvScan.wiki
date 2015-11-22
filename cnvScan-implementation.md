@@ -1,5 +1,3 @@
-# cnvScan implementation
-
 ### cnvScan dependencies
 * Following python packages are required for the cnvScan implementation
  * pybedtools (version: 0.6.7, ** cnvScan Bedtool object creation method is not optimized for pybedtools v.0.7.0) 
@@ -10,6 +8,7 @@
 
   >*cnvScan is only tested with the specified version.
 
+### Stages in cnvScan implementation
 cnvScan can be implemented in four main steps.
 
 1. Formatting CNV results file
