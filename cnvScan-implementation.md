@@ -10,11 +10,12 @@
 
   >*cnvScan is only tested with the specified version.
 
-cnvScan can be implemented in three main steps.
+cnvScan can be implemented in four main steps.
 
-1. CNV prediction and using resulting CNVs as cnvScan input
-2. CNV prediction quality assessment and annotation
-3. CNV filtration
+1. Formatting CNV results file
+1. Creating in-house database
+1. Run cnvScan
+1. CNV filtration
 
 ### 1. Formatting CNV results file
 
@@ -57,7 +58,7 @@ done`
     * 3. Tabix indexed candidate gene list (Not a mandatory parameter)
  * `python cnvScan_VarFilt.py 10 <path to the cnvScan result files> ` 
 
-### 5. Test dataset to run cnvScan
+#### Test dataset to run cnvScan
 * Download the ExomeCopy CNV results files of 14, 1000 genomes exomes and cnvScan inhouse database to test cnvScan
  * [cnvScan test dataset](https://drive.google.com/open?id=0Bzdq1mHGGBescFJoYzFacFV4SnM) 
 
