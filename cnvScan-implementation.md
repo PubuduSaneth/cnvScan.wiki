@@ -1,11 +1,5 @@
 # cnvScan implementation
 
-cnvScan can be implemented in three main steps.
-
-1. CNV prediction and using resulting CNVs as cnvScan input
-2. CNV prediction quality assessment and annotation
-3. CNV filtration
-
 ### cnvScan dependencies
 * Following python packages are required for the cnvScan implementation
  * pybedtools (version: 0.6.7, ** cnvScan Bedtool object creation method is not optimized for pybedtools v.0.7.0) 
@@ -15,6 +9,12 @@ cnvScan can be implemented in three main steps.
  * scipy (version: 0.13.3*)
 
   >*cnvScan is only tested with the specified version.
+
+cnvScan can be implemented in three main steps.
+
+1. CNV prediction and using resulting CNVs as cnvScan input
+2. CNV prediction quality assessment and annotation
+3. CNV filtration
 
 ### 1. Formatting CNV results file
 
