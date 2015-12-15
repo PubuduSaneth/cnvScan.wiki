@@ -54,7 +54,7 @@ done`
  * cnvScan_run.py can take 3 parameters
    * 1. Quality score
     * 2. Path to the folder with cnvScan output files
-    * 3. Tabix indexed candidate gene list (Not a mandatory parameter)
+    * 3. Tabix indexed candidate gene list (Optional parameter)
  * `python cnvScan_VarFilt.py 10 <path to the cnvScan result files> ` 
 
 #### Test dataset to run cnvScan
