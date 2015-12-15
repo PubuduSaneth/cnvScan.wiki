@@ -12,5 +12,5 @@ In summary, cnvScan enables researchers to use different programs to predict CNV
 
 ## cnvScan How to
 ##### 1. [cnvScan tutorial (cnvScan implementation)](https://github.com/PubuduSaneth/cnvScan/wiki/cnvScan-implementation)
-##### 2. [cnvScan resource datasets](https://github.com/PubuduSaneth/cnvScan/wiki/Source-data)
+##### 2. [cnvScan source datasets](https://github.com/PubuduSaneth/cnvScan/wiki/Source-data)
 ##### 3. [cnvScan output format](https://github.com/PubuduSaneth/cnvScan/wiki/cnvScan-output)
