@@ -56,11 +56,7 @@ done`
    * 2. Path to the folder with cnvScan output files
    * 3. Tabix indexed candidate gene list (Optional parameter)
      * Columns in the files are
-       * i.   Chromosome
-       * ii.  Start
-       * iii. End 
-       * iv.  Inheritance
-       * v.   Phenotype
+       * Chromosome<\t>Start<\t>End<\t>Inheritance<\t>Phenotype
 
  * `python cnvScan_VarFilt.py 10 <path to the cnvScan result files> ` 
 
