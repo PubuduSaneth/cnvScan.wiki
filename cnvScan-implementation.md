@@ -52,9 +52,9 @@ done`
 ### 4. CNV filtration
 * Filter cnvScan output file
  * cnvScan_run.py can take 3 parameters
-   1. Quality score
-   2. Path to the folder with cnvScan output files
-   3. Tabix indexed candidate gene list (Optional parameter)
+- 1. Quality score
+- 2. Path to the folder with cnvScan output files
+- 3. Tabix indexed candidate gene list (Optional parameter)
      * Columns in the files are
      * Chromosome<\t>Start<\t>End<\t>Inheritance<\t>Phenotype
 
