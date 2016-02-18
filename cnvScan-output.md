@@ -7,7 +7,7 @@ Format of the cnvScan output file
 | 1 | chr | Chromosome |
 | 2 | start | Start genomic location  |
 | 3 | end | End genomic location |
-| 4 | cnv_state | Deletion / Duplication |
+| 4 | cnv_state | Deletion (1) / Duplication (3) |
 | 5 | score | Default CNV prediction score |
 | 6 | len | Length of the CNV (in bp) |
 | 7 | inDB_count | In-house database CNV count |
