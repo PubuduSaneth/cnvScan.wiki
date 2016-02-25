@@ -39,6 +39,7 @@ done`
 ### 3. Run cnvScan
 
 * Run cnvScan with CNV predictions from multiple samples
+* Refer to the [Source data page](https://github.com/PubuduSaneth/cnvScan/wiki/Source-data) and create the resource directory that contain source dataset required for CNV annotation. Then, specify the full pathname of the resources directory in mypath text file (available at cnvScan GitHub repository).
  * cnvScan_run.py require three parameters: 
    * 1. cnvScan input file
     * 2. cnvScan output file
