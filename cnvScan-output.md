@@ -41,3 +41,12 @@ Format of the cnvScan output file
 | 35 | clinVar_disease | ClinVar CNV count |
 | 36 | hgvs_varName | HGVS name of the CNV if reported in ClinVar |
 
+## gene list
+
+If a gene list is used when invoking cnvScan_VarFilt, three additional fields are inherited from the gene list and appended to the output file
+
+| ColumnID | Column name | Description |
+|:---------|:------------|:------------|
+| 1 | PIDD_GENE | PIDD_GENE |
+| 2 | Inheritance | Inheritance (AD, AR, XD, XR, etc)  |
+| 3 | Phenotype | Long Phenotype description |
