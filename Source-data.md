@@ -24,7 +24,7 @@ Please follow the rest of the document if you wish to generate datasets from ori
 | [PhastCon](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#2-phastcon) | PhastCon element count | |
 |  | PhastCon element Scores (Minimum and Maximum) | [Link](http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/)  |
 |  |  |  |
-| [Haploinsufficiency index](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#3-haploinsufficiency-index) | Haploinsufficiency score | [Link] (http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
+| [Haploinsufficiency index](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#3-haploinsufficiency-index) | Haploinsufficiency score | [Link](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
 |  |  |  |
 | [Gene intolerance](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#4-gene-intolerance) | Gene intolerance score | [Link] (http://chgv.org/GenicIntolerance/) |
 
