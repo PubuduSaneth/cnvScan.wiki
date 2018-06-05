@@ -25,12 +25,12 @@ Format of the cnvScan output file
 | 19 | Gene_intolarance_score | Gene intolerance score |
 | 20 | sanger_cnv | Sanger CNV count |
 | 21 | dgv_cnv | DGV CNV count |
-| 22 | dgv_varType | [DGV Type] (http://dgv.tcag.ca/dgv/app/faq?ref=)  |
-| 23 | dgv_varSubType | [DGV SubType] (http://dgv.tcag.ca/dgv/app/faq?ref=) |
+| 22 | dgv_varType | [DGV Type](http://dgv.tcag.ca/dgv/app/faq?ref=)  |
+| 23 | dgv_varSubType | [DGV SubType](http://dgv.tcag.ca/dgv/app/faq?ref=) |
 | 24 | dgv_pubmedId | DGV PubMedID |
-| 25 | DGV_Stringency2_count | [Inclusive map CNV count] (http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
+| 25 | DGV_Stringency2_count | [Inclusive map CNV count](http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
 | 26 | DGV_Stringency2_PopFreq |  |
-| 27 | DGV_Stringency12_count | [Stringency map CNV count] (http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
+| 27 | DGV_Stringency12_count | [Stringency map CNV count](http://www.ncbi.nlm.nih.gov/pubmed/25645873) |
 | 28 | DGV_Stringency12_popFreq |  |
 | 29 | 1000g_del | 1000 genome deletion count |
 | 30 | 1000g_ins | 1000 genome duplication count |
