@@ -26,7 +26,7 @@ Please follow the rest of the document if you wish to generate datasets from ori
 |  |  |  |
 | [Haploinsufficiency index](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#3-haploinsufficiency-index) | Haploinsufficiency score | [Link](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001154) |
 |  |  |  |
-| [Gene intolerance](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#4-gene-intolerance) | Gene intolerance score | [Link] (http://chgv.org/GenicIntolerance/) |
+| [Gene intolerance](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#4-gene-intolerance) | Gene intolerance score | [Link](http://chgv.org/GenicIntolerance/) |
 
 ### Known CNVs
 
