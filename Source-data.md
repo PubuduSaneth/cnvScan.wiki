@@ -32,7 +32,7 @@ Please follow the rest of the document if you wish to generate datasets from ori
 
 | Source   | Information   | |
 |:----------|:---------------|:------|
-| [Sanger high resolution CNVs](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#5-sanger-high-resolution-cnvs) | Sanger CNV count | [Link] (https://www.sanger.ac.uk/research/areas/humangenetics/cnv/highres_discovery.html) |
+| [Sanger high resolution CNVs](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#5-sanger-high-resolution-cnvs) | Sanger CNV count | [Link](https://www.sanger.ac.uk/research/areas/humangenetics/cnv/highres_discovery.html) |
 |  |  |  |
 | [DGV: Database of Genomic Variants](https://github.com/PubuduSanet/cnvScan/wiki/Source-data---How-to#6-dgv) | DGV CNV count |  |
 |  | Variant type |  |
